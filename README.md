@@ -108,7 +108,6 @@ def get_expired(items, in_advance_days=0):
             if exp_date is None:
                 continue
 
-            # Ключевое исправление: используем <= вместо <
             if exp_date <= threshold:
                 amounts_by_title[title] += batch['amount']
 
