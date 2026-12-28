@@ -113,5 +113,7 @@ def get_expired(items, in_advance_days=0):
 
     return [(title, amount) for title, amount in amounts_by_title.items()]
 ```
+![Скриншот выполнения спринта](yandex.png)
 
+*Скриншот выполнения спринта «Основы Python».*
 
